@@ -6,3 +6,6 @@ venv/
 .env.*
 *.log
 .pytest_cache/
+credentials.env
+*.sqlite3*
+*.duckdb*
